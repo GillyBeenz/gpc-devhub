@@ -259,6 +259,18 @@ const portfolio: Project[] = [
     featured: false,
   },
   {
+    id: 25,
+    name: 'CAD Geometry Generator',
+    category: 'Engineering Tool',
+    status: 'in-dev',
+    description: 'Turns a short list of shapes and their dimensions into STEP and DXF files for AutoCAD and Rhino. A browser page with a 3D preview and a one-click ZIP download, plus a Python version for batch work. Version 0.1 makes spheres, ellipsoids and boxes; reading ship lines plans is next.',
+    tags: ['CAD', 'STEP / DXF', 'Python', 'JavaScript'],
+    icon: '📐',
+    color: '#F59E0B',
+    url: null,
+    featured: false,
+  },
+  {
     id: 16,
     name: 'Wall Acoustic Behaviour Simulator',
     category: 'Engineering Tool',
@@ -572,6 +584,7 @@ function Work() {
 
 // Dated, newest first. Keep entries to what is public on the product sites themselves.
 const UPDATES: { date: string; product: string; text: string }[] = [
+  { date: '1 Nov 2026', product: 'CAD Geometry Generator', text: 'New project: shapes and dimensions in, STEP and DXF files out for AutoCAD and Rhino, with a 3D preview in the browser.' },
   { date: '26 Oct 2026', product: 'WindPulse', text: 'Production build now in daily use on the watch, reading the public Marine Data API.' },
   { date: '25 Oct 2026', product: 'GreenCareerBoard', text: 'Job-seeker accounts: save jobs, track where you applied, manage job alerts and choose the sectors and countries the job list opens with. Signing in is by email link, and the account can be deleted in one step.' },
   { date: '25 Oct 2026', product: 'GreenCareerBoard', text: '200+ roles now imported daily from employers\' own careers pages, plus browse pages by sector and country. Security, SEO and admin checks run automatically on every change.' },
