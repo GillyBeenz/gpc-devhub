@@ -263,10 +263,22 @@ const portfolio: Project[] = [
     name: 'CAD Geometry Generator',
     category: 'Engineering Tool',
     status: 'in-dev',
-    description: 'Turns a short list of shapes and their dimensions into STEP and DXF files for AutoCAD and Rhino. A browser page with a 3D preview and a one-click ZIP download, plus a Python version for batch work. Version 0.1 makes spheres, ellipsoids and boxes; reading ship lines plans is next.',
-    tags: ['CAD', 'STEP / DXF', 'Python', 'JavaScript'],
+    description: 'From a ship\'s 2D drawings to a traceable 3D structure model. Reads a lines plan (DXF) into a faired hull surface, then builds the structure from an Excel workbook: shell zones, decks, bulkheads, double bottom and frames, with positions checked against the general arrangement. A browser studio shows every step, Rhino-style views, areas and weights; exports STEP and DXF. Tested on a 50 m workboat and a container ship hull.',
+    tags: ['Naval Architecture', 'CAD', 'STEP / DXF', 'Python'],
     icon: '📐',
     color: '#F59E0B',
+    url: null,
+    featured: false,
+  },
+  {
+    id: 26,
+    name: 'Windrider PT',
+    category: 'Productivity',
+    status: 'built',
+    description: 'Personal trainer app for the phone. It turns a training plan into daily sessions that fit what is available on the day: bodyweight and light weights in a small room, runs that pass outdoor park equipment, and mobility work, so training continues while travelling without a gym. In personal use.',
+    tags: ['Mobile', 'Fitness', 'Personal'],
+    icon: '🏃',
+    color: '#10B981',
     url: null,
     featured: false,
   },
@@ -584,6 +596,8 @@ function Work() {
 
 // Dated, newest first. Keep entries to what is public on the product sites themselves.
 const UPDATES: { date: string; product: string; text: string }[] = [
+  { date: '2 Nov 2026', product: 'CAD Geometry Generator', text: 'Now reads ship lines plans into a faired 3D hull and builds the first structure model from an Excel workbook: shell, decks, bulkheads, double bottom and frames. A browser studio shows each step with Rhino-style views and the resulting areas and weights.' },
+  { date: 'Nov 2026', product: 'Windrider PT', text: 'Training plan being streamlined for weeks away from a gym (room workouts, park-equipment runs and mobility) before it goes into the app.' },
   { date: '1 Nov 2026', product: 'CAD Geometry Generator', text: 'New project: shapes and dimensions in, STEP and DXF files out for AutoCAD and Rhino, with a 3D preview in the browser.' },
   { date: '26 Oct 2026', product: 'WindPulse', text: 'Production build now in daily use on the watch, reading the public Marine Data API.' },
   { date: '25 Oct 2026', product: 'GreenCareerBoard', text: 'Job-seeker accounts: save jobs, track where you applied, manage job alerts and choose the sectors and countries the job list opens with. Signing in is by email link, and the account can be deleted in one step.' },
