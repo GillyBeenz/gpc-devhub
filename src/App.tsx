@@ -263,7 +263,7 @@ const portfolio: Project[] = [
     name: 'CAD Geometry Generator',
     category: 'Engineering Tool',
     status: 'in-dev',
-    description: 'From a ship\'s 2D drawings to a traceable 3D structure model. Reads a lines plan (DXF) into a faired hull surface, then builds the structure from an Excel workbook: shell zones, decks, bulkheads, double bottom and frames, with positions checked against the general arrangement. A browser studio shows every step, Rhino-style views, areas and weights; exports STEP and DXF. Tested on a 50 m workboat and a container ship hull.',
+    description: 'From a ship\'s 2D drawings to a traceable 3D structure model and production data. Reads a lines plan (DXF), including hard-chine hulls, into a hull surface, then builds the structure from an Excel workbook: shell plating and longitudinals, decks, bulkheads, double bottom, frames, automatic brackets and cut-outs where members cross. Projects pass an approval step before the build, and every flat plate gets a cutting file. A local studio app shows each step in 3D; exports STEP and DXF. First complete build: a 30 m crew transfer vessel. Working names Keelwright / Hullgen.',
     tags: ['Naval Architecture', 'CAD', 'STEP / DXF', 'Python'],
     icon: '📐',
     color: '#F59E0B',
@@ -275,8 +275,8 @@ const portfolio: Project[] = [
     name: 'Windrider PT',
     category: 'Productivity',
     status: 'built',
-    description: 'Personal trainer app for the phone. It turns a training plan into daily sessions that fit what is available on the day: bodyweight and light weights in a small room, runs that pass outdoor park equipment, and mobility work, so training continues while travelling without a gym. In personal use.',
-    tags: ['Mobile', 'Fitness', 'Personal'],
+    description: 'Android personal trainer app for strength, running, mobility and wind sports. It builds a rotating training plan that fits what is available on the day (a small room, light weights, outdoor park equipment), picks sessions around the wind forecast from the Marine Data API, and matches completed workouts from Strava to track training load. Built and tested automatically in the cloud and installed through a Google Play test track. In personal use.',
+    tags: ['Android', 'Kotlin', 'Strava', 'Marine Data API'],
     icon: '🏃',
     color: '#10B981',
     url: null,
@@ -596,8 +596,9 @@ function Work() {
 
 // Dated, newest first. Keep entries to what is public on the product sites themselves.
 const UPDATES: { date: string; product: string; text: string }[] = [
+  { date: '17 Nov 2026', product: 'CAD Geometry Generator', text: 'First complete build of a 30 m crew transfer vessel, approved and generated from its drawings: shell longitudinals, automatic brackets, cut-outs where members cross, and a cutting file for every flat plate. Hard-chine hulls are now supported.' },
+  { date: '9 Nov 2026', product: 'Windrider PT', text: 'Training plan now in the app: a rotating plan, sessions chosen around the wind forecast from the Marine Data API, and Strava workouts matched to measure training load. Delivered to the phone through a Google Play test track.' },
   { date: '2 Nov 2026', product: 'CAD Geometry Generator', text: 'Now reads ship lines plans into a faired 3D hull and builds the first structure model from an Excel workbook: shell, decks, bulkheads, double bottom and frames. A browser studio shows each step with Rhino-style views and the resulting areas and weights.' },
-  { date: 'Nov 2026', product: 'Windrider PT', text: 'Training plan being streamlined for weeks away from a gym (room workouts, park-equipment runs and mobility) before it goes into the app.' },
   { date: '1 Nov 2026', product: 'CAD Geometry Generator', text: 'New project: shapes and dimensions in, STEP and DXF files out for AutoCAD and Rhino, with a 3D preview in the browser.' },
   { date: '26 Oct 2026', product: 'WindPulse', text: 'Production build now in daily use on the watch, reading the public Marine Data API.' },
   { date: '25 Oct 2026', product: 'GreenCareerBoard', text: 'Job-seeker accounts: save jobs, track where you applied, manage job alerts and choose the sectors and countries the job list opens with. Signing in is by email link, and the account can be deleted in one step.' },
