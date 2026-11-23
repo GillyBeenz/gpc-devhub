@@ -596,6 +596,7 @@ function Work() {
 
 // Dated, newest first. Keep entries to what is public on the product sites themselves.
 const UPDATES: { date: string; product: string; text: string }[] = [
+  { date: '23 Nov 2026', product: 'EU Compliance Data APIs', text: 'Black Friday: 50% off every API on compliancerates.com until 30 November. Call packs at half price, and subscriptions at half price for their first 3 months. Code BLACKFRIDAY50, filled in automatically at checkout.' },
   { date: '17 Nov 2026', product: 'CAD Geometry Generator', text: 'First complete build of a 30 m crew transfer vessel, approved and generated from its drawings: shell longitudinals, automatic brackets, cut-outs where members cross, and a cutting file for every flat plate. Hard-chine hulls are now supported.' },
   { date: '9 Nov 2026', product: 'Windrider PT', text: 'Training plan now in the app: a rotating plan, sessions chosen around the wind forecast from the Marine Data API, and Strava workouts matched to measure training load. Delivered to the phone through a Google Play test track.' },
   { date: '2 Nov 2026', product: 'CAD Geometry Generator', text: 'Now reads ship lines plans into a faired 3D hull and builds the first structure model from an Excel workbook: shell, decks, bulkheads, double bottom and frames. A browser studio shows each step with Rhino-style views and the resulting areas and weights.' },
